@@ -22,12 +22,6 @@ The DevOps working group is an umbrella for multiple, more specific projects. Se
 - Communication: [Build/Test/Release](https://discuss.openedx.org/c/working-groups/build-test-release) working group forum category and #wg-build-test-release Slack channel.
 - Issue management: [project board](https://github.com/orgs/openedx/projects/28/views/15)
 
-### Developer Experience working group
-
-- General information: [Developer Experience workspace](https://openedx.atlassian.net/wiki/spaces/COMM/pages/3583016961/Developer+Experience+Working+Group)
-- Communication: [Developer Experience](https://discuss.openedx.org/c/working-groups/dev-experience) working group forum category and #wg-developer-experience Slack channel.
-- Issue management: [Developer Experience working group](https://github.com/orgs/openedx/projects/37)
-
 ### Large Instances working group
 
 - General information: [Large Instances workspace](https://openedx.atlassian.net/wiki/spaces/COMM/pages/3655008783/Large+Instances+-+DevOps+Sub-Working+Group)
@@ -76,7 +70,6 @@ Awesome! Have a look at the following issues:
 
 - DevOps ["good first issues"](https://github.com/openedx/wg-devops/issues?q=is%3Aopen+is%3Aissue+label%3Agood-first-issue)
 - Build/Test/Release [bugs](https://github.com/openedx/build-test-release-wg/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
-- Developer Experience ["good first issues"](https://github.com/openedx/wg-developer-experience/issues?q=is%3Aopen+is%3Aissue+label%3Agood-first-issue)
 - Large Instances ["good first issues"](https://github.com/orgs/openedx/projects/42/views/3)
 - Tutor ["good first issues"](https://github.com/orgs/overhangio/projects/4/views/1?filterQuery=-label%3A%22good+first+issue%22) (check the "Backlog" column)
 Also, read the Open edX [Contributing Guidelines](https://github.com/openedx/.github/blob/master/CONTRIBUTING.md) document.
